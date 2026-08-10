@@ -6,8 +6,6 @@
        
 # Modelagem Dimensional
 
-# Introdução à Modelagem Dimensional
-
 A **Modelagem Dimensional** é uma técnica de design de banco de dados utilizada para estruturar data warehouses e data marts. 
 **Principal Objetivo** é **otimizar a velocidade de consulta** e facilitar a leitura dos dados por usuários de negócios e ferramentas de Business Intelligence (BI).
 
